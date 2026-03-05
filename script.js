@@ -1,5 +1,5 @@
 s
-const characters = ["Garfield", "Odie", "Nermal", "Pooky", "Jon"];
+const characters = ["Garfield", "Odie", "Nermal", "Pooky", "Jon", "Ben10", "Gwen"];
 
 const selectBox = document.getElementById("characterSelect");
 
